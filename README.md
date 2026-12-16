@@ -1,11 +1,10 @@
-<p align="center"> <img width="579" height="33" alt="white" src="https://github.com/user-attachments/assets/7ab1f8ed-6701-4d23-af26-73a30d4d8a3b" />
+<p align="center"> <img width="640" height="64" alt="Tumblr-l-239699782578300" src="https://github.com/user-attachments/assets/c568a277-b657-4884-8fbc-43350eba7dce" />
 
 
-<p align="center"> $\color{#eae7de}\large{\textsf{" i can do that (ᵕ—ᴗ—) "}}$
+
+<p align="center"> <img width="268" height="250" alt="tumblr_e5eaee1748e22c7cb98f993041fbd4e3_42e00cc1_400" src="https://github.com/user-attachments/assets/48a24955-034b-4c71-9271-7ba1a74481d1" /> <img width="268" height="250" alt="tumblr_8a4d6816cac676744a2a0012417a820d_f5878eb4_400" src="https://github.com/user-attachments/assets/eb574a09-836a-4ca8-a36d-b50f54fbdaaf" />
 
 
-<p align="center"> <img width="540" height="338" alt="tumblr_8bb62532413388c58fb3681bdc4c889b_ff9c3e77_540" src="https://github.com/user-attachments/assets/e0b8f6e5-79b6-4f2e-969e-6db363971ad2" />
 <p align="center"> <sub><a href="https://rentry.co/b-hodukavich">view my rentry</a></sub> </a>
-<p align="center"> <img width="99" height="56" alt="ezgif com-crop (3)" src="https://github.com/user-attachments/assets/0ce65ab0-324f-4c71-89dc-0d884b01f00d"> <img width="99" height="56" alt="ezgif com-crop (2)" src="https://github.com/user-attachments/assets/dff4ebce-1c36-4ebd-9635-aab9abdc6a5b" />
 
-<p align="center"> <img width="579" height="33" alt="ppooopooo" src="https://github.com/user-attachments/assets/35b9f98b-6602-4383-9a7d-5c952c26b603" />
+<p align="center"> <img width="640" height="64" alt="Tumblr-l-239700845690122" src="https://github.com/user-attachments/assets/6010b9f0-b11a-49bd-9c69-6634b02b0e29" />
