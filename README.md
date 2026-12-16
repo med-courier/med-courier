@@ -6,4 +6,4 @@
 
 
 
-<p align="center"> <sub><a href="https://rentry.co/b-hodukavich">view my rentry</a></sub> </a>
+<p align="center"> <a href="https://rentry.co/b-hodukavich">view my rentry</a></sub> </a>
