@@ -1,5 +1,7 @@
+<p align="center"> <img width="598" height="470" alt="GettysKid Chiikawa (2)" src="https://github.com/user-attachments/assets/4a554995-f328-439a-8d70-996746807dad" />
 
-<p align="center"> <img width="500" height="294" alt="tumblr_1b05a100359c975b3440dc79f3eebb64_e715dc1c_500" src="https://github.com/user-attachments/assets/b53265bf-ecda-4991-92d8-4b223f036d0a" />
+
+
 
 
 
