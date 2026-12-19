@@ -1,5 +1,5 @@
 
-<p align="center"> <img width="598" height="470" alt="GettysKid Chiikawa (2)" src="https://github.com/user-attachments/assets/4a554995-f328-439a-8d70-996746807dad" />
+<p align="center"> <img width="490" height="490" alt="HZrI35GXwAER8vA" src="https://github.com/user-attachments/assets/5e7ca61c-83d8-490d-aed9-4177ea35f223" />
 
 
 
